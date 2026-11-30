@@ -63,3 +63,15 @@ Real-ESRGAN (`realesr-general-x4v3`, BSD-3-Clause, © Xintao Wang) взят из
 ## Лицензия
 
 GPL-3.0, как и Open Camera (см. `gpl-3.0.txt`). Open Camera © Mark Harman. Иконки Google Material Design и библиотеки AndroidX распространяются под Apache 2.0.
+
+## Frend Connect — голосовые команды через ассистента Frend
+
+Приложение подключено к ассистенту [Frend](https://github.com/Teamcargo-bulaevo-kz/Frend): он сам находит его на телефоне, знает его команды и выполняет их голосом.
+Вход — невидимый экран `FrendConnectActivity` (действие `com.frend.action.COMMAND`, extra `command`), список команд — в `AndroidManifest.xml` (`com.frend.capabilities`).
+
+| Команда | Что делает | Как попросить |
+|---|---|---|
+| `open` | Открыть NeuroCam (фото) | открой нейрокамеру |
+| `video` | Видео в NeuroCam | сними видео нейрокамерой |
+| `selfie` | Селфи (фронтальная камера) | селфи нейрокамерой |
+| `back` | Основная камера | нейрокамера основная камера |

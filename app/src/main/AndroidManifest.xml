@@ -169,6 +169,20 @@
             android:exported="false"
             tools:targetApi="31"
             />
+        <!-- Frend Connect: голосовые команды этого приложения для ассистента Frend -->
+        <activity
+            android:name=".FrendConnectActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="com.frend.action.COMMAND" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.frend.capabilities" android:value='[{"command":"open","title":"Открыть NeuroCam (фото)","ui":true,"phrases":["открой нейрокамеру","сфоткай нейрокамерой","открой камеру нейрокам","фото нейрокамерой"]},{"command":"video","title":"Видео в NeuroCam","ui":true,"phrases":["сними видео нейрокамерой","видео нейрокамерой","нейрокамера видео"]},{"command":"selfie","title":"Селфи (фронтальная камера)","ui":true,"phrases":["селфи нейрокамерой","нейрокамера селфи","фронтальная нейрокамера"]},{"command":"back","title":"Основная камера","ui":true,"phrases":["нейрокамера основная камера","нейрокамера задняя камера"]}]' />
+            <meta-data android:name="com.frend.about" android:value="NeuroCam — AI-камера на основе Open Camera: фото, видео, ручные настройки и ИИ-улучшение снимков." />
+        </activity>
     </application>
     <!-- needed for targetting Android 11 - see https://developer.android.com/about/versions/11/behavior-changes-11 -->
     <queries>
